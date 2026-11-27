@@ -27,7 +27,7 @@ class Settings(BaseSettings):
     environment: str = "development"
 
     gemini_api_key: str = ""
-    gemini_model: str = "gemini-2.5-flash"
+    gemini_model: str = "gemini-3.5-flash-lite"
 
     max_upload_size_mb: int = Field(default=10, ge=1, le=50)
     max_image_dimension: int = Field(default=1600, ge=256, le=4096)

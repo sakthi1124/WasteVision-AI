@@ -1,7 +1,7 @@
 import type { ApiErrorBody, AppConfig, WasteAnalysis } from "../types";
 
 export const API_BASE_URL = (
-  import.meta.env.VITE_API_BASE_URL ?? "http://localhost:8000"
+  import.meta.env.VITE_API_BASE_URL ?? "http://127.0.0.1:8001"
 ).replace(/\/+$/, "");
 
 const CONFIG_TIMEOUT_MS = 12_000;
